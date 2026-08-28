@@ -1,0 +1,132 @@
+
+
+
+### 
+
+
+
+GET http://localhost:3000/
+
+
+
+### 
+
+
+
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+  "nome": "Relampago Maquin",
+  "cpf": "12345678900",
+  "perfil": "almoxarife",
+  "senha": "123"
+}
+
+
+
+### 
+
+
+
+POST http://localhost:3000/usuarios/login
+Content-Type: application/json
+
+{
+  "cpf": "12345678900",
+  "senha": "123"
+}
+
+
+
+###
+
+
+
+POST http://localhost:3000/produtos
+Content-Type: application/json
+
+{
+  "nome": "Cabo de Madeira para Martelo",
+  "descricao": "Cabo ergonômico de alta resistência para montagem de martelos",
+  "tamanho": "30cm",
+  "peso_em_kg": 0.20,
+  "caracteristicas": "Madeira tratada",
+  "quant_em_estoque": 50,
+  "estoque_minimo": 10
+}
+
+
+
+### 
+
+
+
+GET http://localhost:3000/produtos
+
+
+
+### 
+
+
+
+GET http://localhost:3000/produtos?busca=Cabo
+
+
+
+### 
+
+
+
+GET http://localhost:3000/produtos?ordem=asc
+
+
+
+### 
+
+
+
+PUT http://localhost:3000/produtos/1
+Content-Type: application/json
+
+{
+  "nome": "Cabo de Madeira Anatômico Reforçado",
+  "descricao": "Cabo de madeira de lei com dupla camada de verniz",
+  "tamanho": "32cm",
+  "peso_em_kg": 0.22,
+  "caracteristicas": "Madeira tratada, acabamento anatômico e antiderrapante",
+  "quant_em_estoque": 50,
+  "estoque_minimo": 10
+}
+
+
+
+###
+
+
+
+DELETE http://localhost:3000/produtos/1
+
+
+### 
+
+
+
+POST http://localhost:3000/movimentacoes
+Content-Type: application/json
+
+{
+  "id_material": 1,
+  "cpf_responsavel": "12345678900",
+  "tipo_operacao": "entrada",
+  "quantidade": 20,
+  "data_operacao": "2026-08-28T09:00:00"
+}
+
+
+
+### 
+
+
+
+GET http://localhost:3000/movimentacoes
